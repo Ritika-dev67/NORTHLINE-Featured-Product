@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Discover the Linen Overshirt by Northline, a relaxed everyday layer in four colours.">
+  <meta name="theme-color" content="#f8f7f4">
+  <title>NORTHLINE | Featured Product</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="logo" href="./" aria-label="Northline home">NORTHLINE</a>
+      <div class="cart" aria-label="Shopping cart">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M5 8h14l-1 13H6L5 8Zm4 0V6a3 3 0 0 1 6 0v2" />
+        </svg>
+        <span>Cart</span>
+        <span class="cart__count" id="cart-count" aria-live="polite" aria-atomic="true">0</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="product" aria-labelledby="product-title">
+      <figure class="product__media">
+        <img
+          id="product-image"
+          src="https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=1200&q=85"
+          data-fallback="images/shirt-sand.svg"
+          alt="Linen overshirt in Sand"
+          width="1200"
+          height="1500"
+          fetchpriority="high"
+        >
+        <figcaption class="image-caption">An everyday layer, made to move with you.</figcaption>
+      </figure>
+
+      <div class="product__info">
+        <p class="eyebrow">The Northline essentials / 01</p>
+        <h1 id="product-title">The Linen Overshirt</h1>
+        <p class="price">₹2,499 <span class="price__note">Inclusive of all taxes</span></p>
+        <p class="description">A relaxed, breathable layer with a clean silhouette. Wear it open over a tee or buttoned up on its own.</p>
+
+        <form id="product-form" novalidate>
+          <fieldset class="selector-group">
+            <legend>Colour <span class="legend-detail">— <span id="color-name">Sand</span></span></legend>
+            <div class="options color-options" id="color-options" aria-label="Choose a colour"></div>
+          </fieldset>
+
+          <fieldset class="selector-group">
+            <legend>Size <span class="legend-detail">— <span id="size-guide-label">Choose your usual size</span></span></legend>
+            <div class="options size-options" id="size-options" aria-label="Choose a size"></div>
+          </fieldset>
+
+          <p class="stock-note" id="stock-note" aria-live="polite">Select a size to check availability.</p>
+          <button class="button" type="submit" id="add-to-cart">Add to Cart</button>
+          <p class="feedback" id="feedback" role="status" aria-live="polite"></p>
+        </form>
+        <p class="delivery-note"><span aria-hidden="true">↗</span> Easy returns within 15 days</p>
+        <noscript><p class="no-script">Please enable JavaScript to choose options and add this product to your cart.</p></noscript>
+      </div>
+    </article>
+
+    <section class="related" aria-labelledby="related-title">
+      <div class="related__header">
+        <div>
+          <p class="eyebrow">Complete the look</p>
+          <h2 id="related-title">You may also like</h2>
+        </div>
+        <div class="related__controls" aria-label="Related products controls">
+          <button type="button" id="prev" aria-label="Scroll to previous products" disabled>
+            <span aria-hidden="true">←</span>
+          </button>
+          <button type="button" id="next" aria-label="Scroll to next products">
+            <span aria-hidden="true">→</span>
+          </button>
+        </div>
+      </div>
+
+      <ul class="carousel" id="carousel" tabindex="0" aria-label="Related products">
+        <li class="card">
+          <a class="card__link" href="#related-title" aria-label="Everyday Cotton Tee, ₹899">
+            <div class="card__image-wrap">
+              <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=80" data-fallback="images/tee.svg" alt="White cotton crew-neck tee" width="800" height="1000" loading="lazy">
+            </div>
+            <div class="card__details"><h3>Everyday Cotton Tee</h3><p>₹899</p></div>
+          </a>
+        </li>
+        <li class="card">
+          <a class="card__link" href="#related-title" aria-label="Tapered Trousers, ₹2,199">
+            <div class="card__image-wrap">
+              <img src="https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=800&q=80" data-fallback="images/trousers.svg" alt="Neutral tailored trousers" width="800" height="1000" loading="lazy">
+            </div>
+            <div class="card__details"><h3>Tapered Trousers</h3><p>₹2,199</p></div>
+          </a>
+        </li>
+        <li class="card">
+          <a class="card__link" href="#related-title" aria-label="Washed Denim Jacket, ₹3,499">
+            <div class="card__image-wrap">
+              <img src="https://images.unsplash.com/photo-1543076447-215ad9ba6923?auto=format&fit=crop&w=800&q=80" data-fallback="images/jacket.svg" alt="Blue denim jacket" width="800" height="1000" loading="lazy">
+            </div>
+            <div class="card__details"><h3>Washed Denim Jacket</h3><p>₹3,499</p></div>
+          </a>
+        </li>
+        <li class="card">
+          <a class="card__link" href="#related-title" aria-label="Soft Knit Sweater, ₹2,799">
+            <div class="card__image-wrap">
+              <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=800&q=80" data-fallback="images/knit.svg" alt="Oatmeal knit sweater" width="800" height="1000" loading="lazy">
+            </div>
+            <div class="card__details"><h3>Soft Knit Sweater</h3><p>₹2,799</p></div>
+          </a>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container"><p>Thoughtfully made for everyday wear. <span>© Northline</span></p></div>
+  </footer>
+</body>
+</html>
