@@ -7,14 +7,14 @@ const COLORS = {
   sand: {
     name: 'Sand',
     hex: '#c9b08a',
-    image: 'https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=1200&q=85',
+    image: 'https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQmrrXHs54Vilq4NaT10SCvRXJJ6XhJwtJpB-cizWerBpC7n31_X8Uf04ojcp4TlVLTax5j8NXli9b8Dd9Ax-6B7f8_igpKBmFPFysa8vo',
     fallback: 'images/shirt-sand.svg',
     stock: { XS: 4, S: 6, M: 2, L: 5, XL: 0 }
   },
   olive: {
     name: 'Olive',
     hex: '#66704a',
-    image: 'https://images.unsplash.com/photo-1603252109303-2751441dd157?auto=format&fit=crop&w=1200&q=85',
+    image: 'https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQDEDLN4sXCcBPhUPPM_0ZlnAfYnhz9mrdW_ns27F2-jki8BfWfVEQnzx8plfxFOYpAqafVLsrzBe3gXQODmpxdyR_40fRTDkLPKjj2bbP6aFKlqFYx33S1',
     fallback: 'images/shirt-olive.svg',
     stock: { XS: 0, S: 3, M: 7, L: 0, XL: 4 }
   },
@@ -28,7 +28,7 @@ const COLORS = {
   rust: {
     name: 'Rust',
     hex: '#a5512f',
-    image: 'https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=1200&q=85',
+    image: 'https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQalja36r2vpjSFwLnYZSkUHtyF_taYbzW6DmpvvWPQ36Qh5YZkAA6cJCU9NZUc1fN3Y03gBn4TP4WFyrE3PpxyznRThdcSa-AJGg7Z4gY',
     fallback: 'images/shirt-rust.svg',
     stock: { XS: 2, S: 4, M: 0, L: 1, XL: 0 }
   }
